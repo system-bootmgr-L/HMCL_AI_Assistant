@@ -1,0 +1,60 @@
+.ai-page {
+    -ai-background: #f3f5fa; -ai-panel: #ffffff; -ai-text: #24324b;
+    -ai-muted: #7b8497; -ai-border: #e3e8f2; -ai-accent: #5669d6; -ai-soft: #eef1fe;
+    -fx-background-color: -ai-background; -fx-font-size: 13px;
+}
+.ai-page:dark {
+    -ai-background: #141b29; -ai-panel: #1e2839; -ai-text: #e1e8f5;
+    -ai-muted: #94a3bc; -ai-border: #303e55; -ai-accent: #93a4ff; -ai-soft: #293653;
+}
+.ai-page .label { -fx-text-fill: -ai-text; }
+.ai-page .ai-muted, .ai-page .ai-disclosure { -fx-text-fill: -ai-muted; -fx-font-size: 11px; }
+.ai-page .ai-disclosure { -fx-padding: 0 6 0 6; }
+.ai-page .ai-brand-icon { -fx-background-color: #5b6bd5; -fx-text-fill: white; -fx-font-size: 25px; -fx-background-radius: 12; -fx-padding: 6 13; }
+.ai-page .ai-brand-title { -fx-font-size: 19px; -fx-font-weight: bold; }
+.ai-page .ai-status { -fx-background-color: -ai-soft; -fx-background-radius: 20; -fx-padding: 6 10; -fx-text-fill: -ai-accent; -fx-max-width: 220; }
+.ai-page .ai-conversation { -fx-background-color: transparent; -fx-background: transparent; -fx-border-width: 0; -fx-padding: 0; }
+.ai-page .ai-conversation > .viewport { -fx-background-color: transparent; }
+.ai-page .ai-conversation > .scroll-bar:vertical { -fx-background-color: transparent; -fx-pref-width: 9; }
+.ai-page .ai-message { -fx-background-color: -ai-panel; -fx-background-radius: 14; -fx-border-color: -ai-border; -fx-border-radius: 14; -fx-padding: 14 18 18 18; }
+.ai-page .ai-user-message { -fx-background-color: -ai-soft; -fx-border-color: transparent; }
+.ai-page .ai-error-message { -fx-border-color: #d6a48d; }
+.ai-page .ai-author { -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: -ai-accent; }
+.ai-page .ai-markdown .ai-inline { -fx-fill: -ai-text; -fx-font-size: 14px; }
+.ai-page .ai-markdown .ai-inline-code { -fx-fill: -ai-accent; -fx-font-family: Consolas, monospace; -fx-font-size: 13px; }
+.ai-page .ai-markdown .ai-link { -fx-fill: -ai-accent; }
+.ai-page .ai-heading-1 .ai-inline { -fx-font-size: 23px; -fx-font-weight: bold; }
+.ai-page .ai-heading-2 .ai-inline { -fx-font-size: 19px; -fx-font-weight: bold; }
+.ai-page .ai-heading-3 .ai-inline { -fx-font-size: 16px; -fx-font-weight: bold; }
+.ai-page .ai-heading-4 .ai-inline { -fx-font-weight: bold; }
+.ai-page .ai-list-marker { -fx-text-fill: -ai-accent; -fx-padding: 1 0 0 0; }
+.ai-page .ai-quote { -fx-background-color: -ai-soft; -fx-border-color: -ai-accent; -fx-border-width: 0 0 0 3; -fx-padding: 10 14; }
+.ai-page .ai-code-panel { -fx-background-color: -ai-background; -fx-background-radius: 8; -fx-padding: 10; }
+.ai-page .ai-code { -fx-font-family: Consolas, monospace; -fx-font-size: 12px; -fx-text-fill: -ai-text; -fx-control-inner-background: -ai-background; -fx-background-color: transparent; -fx-border-color: transparent; }
+.ai-page .ai-table-cell { -fx-border-color: -ai-border; -fx-background-color: -ai-panel; }
+.ai-page .ai-table-head { -fx-border-color: -ai-border; -fx-background-color: -ai-soft; }
+.ai-page .ai-table-head .ai-inline { -fx-font-weight: bold; }
+.ai-page .ai-tool-card > .title { -fx-background-color: -ai-soft; -fx-background-radius: 8; -fx-padding: 10 14; }
+.ai-page .ai-tool-card > .title .text { -fx-fill: -ai-accent; }
+.ai-page .ai-tool-card > .content { -fx-background-color: -ai-panel; -fx-border-color: -ai-border; -fx-border-radius: 0 0 8 8; }
+.ai-page .ai-tool-detail { -fx-control-inner-background: -ai-panel; -fx-text-fill: -ai-text; -fx-font-family: Consolas, monospace; -fx-font-size: 12px; }
+.ai-page .ai-composer { -fx-background-color: -ai-panel; -fx-background-radius: 14; -fx-border-color: -ai-border; -fx-border-radius: 14; -fx-padding: 12 14; }
+.ai-page .ai-input { -fx-background-color: transparent; -fx-control-inner-background: -ai-panel; -fx-text-fill: -ai-text; -fx-prompt-text-fill: -ai-muted; -fx-font-size: 14px; -fx-padding: 0; -fx-border-width: 0; }
+.ai-page .ai-input .content { -fx-background-color: -ai-panel; -fx-padding: 5; }
+.ai-page .ai-primary-button { -fx-background-color: #596bd6; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 9 20; -fx-background-radius: 9; }
+.ai-page .ai-primary-button:hover { -fx-background-color: #4758bf; }
+.ai-page .ai-secondary-button { -fx-background-color: -ai-soft; -fx-text-fill: -ai-accent; -fx-padding: 8 12; -fx-background-radius: 8; }
+.ai-page .ai-text-button { -fx-background-color: transparent; -fx-text-fill: -ai-muted; -fx-padding: 5 8; -fx-font-size: 11px; -fx-border-color: transparent; }
+.ai-page .ai-text-button:hover { -fx-text-fill: -ai-accent; -fx-background-color: -ai-soft; -fx-background-radius: 6; }
+.ai-page .ai-attachment { -fx-background-color: -ai-soft; -fx-background-radius: 7; -fx-padding: 3 7 3 10; }
+.ai-page .ai-attachment .label { -fx-font-size: 11px; }
+.ai-page .ai-welcome-icon { -fx-font-size: 46px; -fx-text-fill: -ai-accent; }
+.ai-page .ai-welcome-title { -fx-font-size: 25px; -fx-font-weight: bold; }
+.ai-page .ai-starter { -fx-background-color: -ai-panel; -fx-text-fill: -ai-text; -fx-border-color: -ai-border; -fx-border-radius: 10; -fx-background-radius: 10; -fx-padding: 14 20; -fx-alignment: center-left; }
+.ai-page .ai-starter:hover { -fx-background-color: -ai-soft; -fx-border-color: -ai-accent; }
+
+.ai-page .ai-instance-selector { -fx-background-color: -ai-panel; -fx-border-color: -ai-border; -fx-border-radius: 6; -fx-background-radius: 6; }
+.ai-page .ai-selectable-source { -fx-control-inner-background: -ai-panel; -fx-text-fill: -ai-text; -fx-font-size: 14px; -fx-background-color: transparent; }
+
+.ai-page .ai-instance-selector .list-cell { -fx-text-fill: -ai-text; -fx-background-color: transparent; }
+.ai-page .ai-text-button:selected { -fx-text-fill: -ai-accent; -fx-background-color: -ai-soft; -fx-background-radius: 6; }
